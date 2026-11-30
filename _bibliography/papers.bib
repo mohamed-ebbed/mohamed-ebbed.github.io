@@ -3,12 +3,13 @@
 
 @article{ebbed2026flowsurf4d,
   abbr        = {Preprint},
-  bibtex_show = {false},
-  title       = {FlowSurf4D: Dynamic Surface Reconstruction with Dense Correspondence from Multi-View Video},
+  bibtex_show = {true},
+  title       = {FlowSurf4D: Dynamic Surface Reconstruction with Dense Correspondences from Multi-View Video},
   author      = {Ebbed, Mohamed and Baieri, Daniele and Golyanik, Vladislav and Lähner, Zorah},
-  journal     = {Preprint},
+  journal     = {arXiv preprint arXiv:2611.37461},
   year        = {2026},
   abstract    = {Applications such as texture editing and animation need deforming surfaces reconstructed from multi-view video to be accurate in every frame and in dense correspondence over time. Existing methods trade one for the other: reconstructing every frame independently gives the most accurate surfaces but no correspondences, and canonical-deformation methods relate the frames only implicitly, through deformations into a canonical space that are fit to each frame separately and need not agree, resulting in inaccurate correspondences. We present FlowSurf4D, which represents a deforming surface by a canonical signed distance field, deformation fields, and bidirectional 3D flow fields between adjacent frames that make the correspondences between frames explicit. The flow fields are supervised by optical flow and optimized jointly with the surfaces of adjacent frames in a sliding window. Chaining the flow fields yields dense correspondences between all frames, more accurate than those obtained through the canonical space of the same model. On ActorsHQ and DeformingThings4D, FlowSurf4D reconstructs the most accurate surfaces among dynamic methods on every scene, with the lowest temporal consistency error on DeformingThings4D, and is competitive with per-frame static methods. On DeformingThings4D, its correspondences have a 43\% lower mean geodesic error than those that the next best dynamic method provides, whose surfaces are less accurate on every scene, and on real captures they agree best with 2D point tracks in held-out cameras.},
+  arxiv       = {2611.37461},
   website     = {https://mohamed-ebbed.github.io/FlowSurf4D/},
   preview     = {flowsurf4d.png},
   selected    = {true}
